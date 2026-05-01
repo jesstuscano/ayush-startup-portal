@@ -40,8 +40,8 @@ useEffect(() => {
 
   const handleAuth = async () => {
     const url = isLogin
-      ? "http://localhost:5000/api/auth/login"
-      : "http://localhost:5000/api/auth/signup";
+      ? "https://ayush-startup-backend-8l4g.onrender.com/api/auth/login"
+      : "https://ayush-startup-backend-8l4g.onrender.com/api/auth/signup";
 
     const body = isLogin
       ? { email, password }
@@ -82,7 +82,7 @@ useEffect(() => {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://localhost:5000/api/applications", {
+      const res = await fetch("https://ayush-startup-backend-8l4g.onrender.com/api/applications", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -118,7 +118,7 @@ useEffect(() => {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://localhost:5000/api/applications/my", {
+      const res = await fetch("https://ayush-startup-backend-8l4g.onrender.com/api/applications/my", {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -139,7 +139,7 @@ useEffect(() => {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://localhost:5000/api/applications/my", {
+      const res = await fetch("https://ayush-startup-backend-8l4g.onrender.com/api/applications/my", {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -164,7 +164,7 @@ useEffect(() => {
     try {
       const token = localStorage.getItem("token");
 
-      const res = await fetch("http://localhost:5000/api/applications", {
+      const res = await fetch("https://ayush-startup-backend-8l4g.onrender.com/api/applications", {
         headers: { Authorization: `Bearer ${token}` },
       });
 
@@ -192,7 +192,7 @@ useEffect(() => {
       const token = localStorage.getItem("token");
 
       const res = await fetch(
-        `http://localhost:5000/api/applications/${id}/status`,
+        `https://ayush-startup-backend-8l4g.onrender.com/api/applications/${id}/status`,
         {
           method: "PUT",
           headers: {
